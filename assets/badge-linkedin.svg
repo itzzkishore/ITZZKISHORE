@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="28" role="img" aria-label="LINKEDIN: KISHOREKUMAR-EEE">
+  <title>LINKEDIN: KISHOREKUMAR-EEE</title>
+  <g shape-rendering="crispEdges">
+    <rect width="80" height="28" fill="#555"/>
+    <rect x="80" width="134" height="28" fill="#0A66C2"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100">
+    <text transform="scale(.1)" x="400" y="175" textLength="580" fill="#fff">LINKEDIN</text>
+    <text transform="scale(.1)" x="1470" y="175" textLength="1120" fill="#fff" font-weight="bold">KISHOREKUMAR-EEE</text>
+  </g>
+</svg>

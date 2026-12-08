@@ -14,10 +14,10 @@ I believe in learning by building, continuously improving my technical knowledge
 
 <p>
   <a href="mailto:kishorekumar.eee08@gmail.com">
-    <img src="https://img.shields.io/badge/Email-kishorekumar.eee08%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+    <img src="assets/badge-email.svg" alt="Email">
   </a>
   <a href="https://linkedin.com/in/kishorekumar-eee">
-    <img src="https://img.shields.io/badge/LinkedIn-kishorekumar--eee-0A66C2?style=for-the-badge" alt="LinkedIn">
+    <img src="assets/badge-linkedin.svg" alt="LinkedIn">
   </a>
 </p>
 
@@ -82,9 +82,9 @@ I believe in learning by building, continuously improving my technical knowledge
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-00897B?style=for-the-badge)
-![Generative AI & LLMs](https://img.shields.io/badge/Generative_AI_&_LLMs-6A1B9A?style=for-the-badge)
-![RAG & Agentic AI](https://img.shields.io/badge/RAG_&_Agentic_AI-1E88E5?style=for-the-badge)
+![Deep Learning](assets/badge-deep-learning.svg)
+![Generative AI & LLMs](assets/badge-genai-llms.svg)
+![RAG & Agentic AI](assets/badge-rag-agentic.svg)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
