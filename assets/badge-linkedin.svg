@@ -1,11 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="214" height="28" role="img" aria-label="LINKEDIN: KISHOREKUMAR-EEE">
-  <title>LINKEDIN: KISHOREKUMAR-EEE</title>
-  <g shape-rendering="crispEdges">
-    <rect width="80" height="28" fill="#555"/>
-    <rect x="80" width="134" height="28" fill="#0A66C2"/>
-  </g>
-  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100">
-    <text transform="scale(.1)" x="400" y="175" textLength="580" fill="#fff">LINKEDIN</text>
-    <text transform="scale(.1)" x="1470" y="175" textLength="1120" fill="#fff" font-weight="bold">KISHOREKUMAR-EEE</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="36" viewBox="0 0 176 36" role="img" aria-label="LinkedIn: kishorekumar-eee">
+  <title>LinkedIn: kishorekumar-eee</title>
+  <defs>
+    <linearGradient id="liBg" x1="0" y1="0" x2="176" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#102542"/>
+    </linearGradient>
+    <linearGradient id="liStroke" x1="0" y1="0" x2="176" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A66C2"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="174.5" height="34.5" rx="9" fill="url(#liBg)" stroke="url(#liStroke)" stroke-width="1.5"/>
+  <rect x="8" y="7" width="22" height="22" rx="6" fill="#0A66C2"/>
+  <text x="19" y="22.5" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="800">
+    in
+  </text>
+  <text x="39" y="22" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.2">
+    kishorekumar-eee
+  </text>
 </svg>
