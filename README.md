@@ -2,7 +2,7 @@
 
 <h1>Hi there 👋, I'm Kishorekumar S</h1>
 
-<h3>Aspiring AI/ML Engineer | 2026 EEE Graduate | Exploring Machine Learning, Deep Learning &amp; Generative AI</h3>
+<h3>Aspiring AI/ML Engineer | 2026 EEE Graduate | Machine Learning, Data Science &amp; Generative AI</h3>
 
 <p>
   <a href="mailto:kishorekumar.eee08@gmail.com">
@@ -11,6 +11,10 @@
   <a href="https://linkedin.com/in/kishorekumar-eee">
     <img src="assets/badge-linkedin.svg" alt="LinkedIn">
   </a>
+</p>
+
+<p>
+  <sub>2026 Electrical &amp; Electronics Engineering graduate transitioning into AI/ML through hands-on machine learning, data automation, and deployed web applications.</sub>
 </p>
 
 <p>
@@ -27,15 +31,15 @@
 
 ## 👨‍💻 About Me
 
-I'm an Electrical and Electronics Engineering graduate from Chennai, India, transitioning into the field of Artificial Intelligence and Machine Learning.
+I'm a **2026 Electrical and Electronics Engineering graduate** from Chennai, India, transitioning into **AI/ML Engineering** and **Data Science**.
 
-I'm currently focused on developing practical skills in Python, Machine Learning, Deep Learning, Data Science and Generative AI. I enjoy understanding how intelligent systems work, experimenting with different algorithms, and building projects that solve real-world problems.
+My core technical focus is on **Python**, **SQL**, **Machine Learning**, and **Data Science**, built through practical, industry-derived project implementations covering data preparation, imbalanced classification benchmarking, MySQL pipelines, and deployed FastAPI applications.
 
-My learning journey includes working with supervised learning techniques, artificial neural networks, image classification, data analysis, and exploring modern AI technologies such as Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Agentic AI.
+Alongside supervised machine learning, I am actively learning and building with **Deep Learning**, **Generative AI**, **Large Language Models (LLMs)**, **Retrieval-Augmented Generation (RAG)**, and **Agentic AI**.
 
-I believe in learning by building, continuously improving my technical knowledge, and turning concepts into practical implementations.
+I learn best by building end-to-end systems—turning raw datasets and problem statements into structured, reproducible, and testable software.
 
-**My career goal is to grow as an AI/ML Engineer and contribute to building intelligent, data-driven applications.**
+**Career Objective:** Entry-level **AI/ML Engineer**, **Machine Learning Engineer**, or **Data/AI Engineer** roles where I can contribute to applied machine learning and data-driven software systems.
 
 ---
 
@@ -45,38 +49,73 @@ I believe in learning by building, continuously improving my technical knowledge
 flowchart LR
     classDef eee fill:#120924,stroke:#ffb703,stroke-width:2px,color:#ffffff
     classDef data fill:#1a1136,stroke:#00f0ff,stroke-width:2px,color:#ffffff
+    classDef ml fill:#0b2545,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
     classDef ai fill:#1b0b2e,stroke:#ff007f,stroke-width:2px,color:#ffffff
 
-    EEE["⚡ EEE &amp; Embedded Systems<br/>2 Patented Innovations"]:::eee --> DATA["🐍 Python, SQL &amp; Web<br/>MAP Automation &amp; Matching Engine"]:::data
-    DATA --> ML["🧠 ML &amp; Deep Learning<br/>ANNs &amp; Image Classification"]:::ai
-    ML --> GENAI["✨ GenAI, LLMs, RAG &amp; Agentic AI<br/>FIT4U AI Coach &amp; Next-Gen Apps"]:::ai
+    EEE["⚡ EEE Foundation<br/>Embedded Systems &amp;<br/>2 Patented Innovations"]:::eee --> DATA["🐍 Python, SQL &amp; Data Automation<br/>MAP Compliance &amp; Matching Engine"]:::data
+    DATA --> ML["🧠 ML, Data Science &amp; Deep Learning<br/>MeridianRisk Credit Risk &amp; Benchmarking"]:::ml
+    ML --> GENAI["✨ GenAI, LLMs, RAG &amp; Agentic AI<br/>FIT4U AI Coach &amp; Ongoing Exploration"]:::ai
 ```
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🤖 AI, Data Automation &amp; Software Projects
+### 🤖 AI, Machine Learning &amp; Data Engineering Projects
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h4>🏦 <a href="https://github.com/itzzkishore/bad-debt-prediction-meridianrisk">MeridianRisk — Bad Debt Prediction &amp; Credit Risk Assessment</a> &nbsp;|&nbsp; <a href="https://meridianrisk-app-production.up.railway.app/">Live Application &rarr;</a></h4>
+      <p>
+        An industry-derived credit-risk implementation developed through ProITbridge training using modified project datasets <em>(individual learner adaptation, not an original client deliverable or ProITbridge-endorsed product)</em>.
+      </p>
+      <ul>
+        <li>Prepared and merged multi-source application and bureau records across 91,822 customer profiles (90 features).</li>
+        <li>Benchmarked <strong>5 ML algorithms</strong> (Logistic Regression, Random Forest, XGBoost, CatBoost, HistGradientBoosting) across <strong>15 experiments</strong> with <strong>MLflow</strong> tracking and global <strong>SHAP</strong> analysis.</li>
+        <li>Built an equal-weight <strong>Soft Voting Ensemble</strong> (Combined XGBoost, CatBoost, HistGradientBoosting) served via a <strong>FastAPI + Jinja2</strong> web app, containerized with <strong>Docker</strong> and deployed on <strong>Railway</strong>.</li>
+      </ul>
+      <p><strong>Tech Stack:</strong> <code>Python</code> • <code>pandas</code> • <code>scikit-learn</code> • <code>XGBoost</code> • <code>CatBoost</code> • <code>MLflow</code> • <code>SHAP</code> • <code>FastAPI</code> • <code>Jinja2</code> • <code>Docker</code> • <code>Railway</code></p>
+      <p>
+        <a href="https://github.com/itzzkishore/bad-debt-prediction-meridianrisk">View Repository &rarr;</a> &nbsp;|&nbsp;
+        <a href="https://meridianrisk-app-production.up.railway.app/">Live Application &rarr;</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h4>📊 MAP Compliance Monitoring Project <em>(Private Repo)</em></h4>
-      <p>Automated MAP (Minimum Advertised Price) price monitoring, violation detection, MySQL database integration, and automated draft letter generation.</p>
-      <p><strong>Tech Stack:</strong> <code>Python</code> • <code>Jupyter Notebook</code> • <code>MySQL</code> • <code>Data Automation</code></p>
+      <h4>📊 <a href="https://github.com/itzzkishore/MAP-Compliance-Monitoring-Project">MAP Compliance Monitoring System</a></h4>
+      <p>
+        An industry-derived Minimum Advertised Price (MAP) compliance monitoring implementation completed through ProITbridge training using modified project datasets.
+      </p>
+      <ul>
+        <li>Consolidated multi-source seller snapshots in <strong>Python/pandas</strong> with multi-currency price standardization to INR.</li>
+        <li>Implemented MAP/LPP pricing calculations and rule-based violation classification across a <strong>9-table MySQL</strong> architecture with SQL validation scripts.</li>
+        <li>Automated generation of draft Word (<code>.docx</code>) warning notices for human-in-the-loop review (no automated emails or enforcement).</li>
+      </ul>
+      <p><strong>Tech Stack:</strong> <code>Python</code> • <code>pandas</code> • <code>MySQL</code> • <code>SQL</code> • <code>SQLAlchemy</code> • <code>PyMySQL</code> • <code>python-docx</code></p>
+      <p><a href="https://github.com/itzzkishore/MAP-Compliance-Monitoring-Project">View Repository &rarr;</a></p>
     </td>
     <td width="50%" valign="top">
       <h4>🏋️ <a href="https://github.com/itzzkishore/FIT4U---AI-Personal-Fitness-Coach">FIT4U — AI Personal Fitness Coach</a></h4>
-      <p>AI-powered chatbot that provides personalized fitness guidance and workout support.</p>
-      <p><strong>Tech Stack:</strong> <code>TypeScript</code> • <code>Next.js</code> • <code>Gemini API</code></p>
+      <p>
+        Conversational AI personal fitness chatbot providing tailored workout and nutrition guidance based on user onboarding profiles and injury-aware prompts.
+      </p>
+      <ul>
+        <li>Built interactive onboarding and chat UI with <strong>Next.js</strong> and <strong>TypeScript</strong>.</li>
+        <li>Integrated server-side API route with the <strong>Gemini API</strong> (<code>gemini-2.5-flash</code>) for context-aware coaching responses.</li>
+      </ul>
+      <p><strong>Tech Stack:</strong> <code>Next.js</code> • <code>TypeScript</code> • <code>Gemini API</code></p>
       <p><a href="https://github.com/itzzkishore/FIT4U---AI-Personal-Fitness-Coach">View Repository &rarr;</a></p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4>🔍 <a href="https://github.com/itzzkishore/campus-lost-and-found">Campus Lost &amp; Found Matching Engine</a></h4>
-      <p>Automated web application that matches lost and found campus items using weighted heuristic and Jaccard keyword similarity scoring, powered by HTML5, CSS3, Vanilla JavaScript, and Supabase.</p>
-      <p><strong>Tech Stack:</strong> <code>HTML5</code> • <code>CSS3</code> • <code>Vanilla JavaScript</code> • <code>Supabase (PostgreSQL)</code></p>
+      <h4>🔍 <a href="https://github.com/itzzkishore/campus-lost-and-found">Campus Lost &amp; Found Matching Engine</a> &nbsp;|&nbsp; <a href="https://itzzkishore.github.io/campus-lost-and-found/">Live Demo &rarr;</a></h4>
+      <p>
+        Web application that matches lost and found campus items using <strong>weighted heuristic scoring</strong> and <strong>Jaccard keyword similarity</strong>, backed by <strong>Supabase</strong> and anti-fraud claim verification.
+      </p>
+      <p><strong>Tech Stack:</strong> <code>HTML</code> • <code>CSS</code> • <code>JavaScript</code> • <code>Supabase</code></p>
       <p>
         <a href="https://github.com/itzzkishore/campus-lost-and-found">View Repository &rarr;</a> &nbsp;|&nbsp;
         <a href="https://itzzkishore.github.io/campus-lost-and-found/">Live Demo &rarr;</a>
@@ -108,21 +147,37 @@ flowchart LR
 
 ## 🛠️ Tech Stack &amp; Skills
 
-<div align="center">
-
+#### Programming &amp; Data
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
-![Deep Learning](assets/badge-deep-learning.svg)
-![Generative AI & LLMs](assets/badge-genai-llms.svg)
-![RAG & Agentic AI](assets/badge-rag-agentic.svg)
+![SQL](https://img.shields.io/badge/SQL-0F766E?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+#### Machine Learning
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-153052?style=for-the-badge)
+![CatBoost](https://img.shields.io/badge/CatBoost-0D9488?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
+![Deep Learning](assets/badge-deep-learning.svg)
+![SHAP](https://img.shields.io/badge/SHAP-334155?style=for-the-badge)
+
+#### AI &amp; Generative AI
+![Generative AI & LLMs](assets/badge-genai-llms.svg)
+![RAG & Agentic AI](assets/badge-rag-agentic.svg)
+![Google Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+#### Frameworks, Tools &amp; Deployment
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
 
 ---
 
