@@ -53,7 +53,7 @@ flowchart LR
     classDef ai fill:#1b0b2e,stroke:#ff007f,stroke-width:2px,color:#ffffff
 
     EEE["⚡ EEE Foundation<br/>Embedded Systems &amp;<br/>2 Patented Innovations"]:::eee --> DATA["🐍 Python, SQL &amp; Data Automation<br/>MAP Compliance &amp; Matching Engine"]:::data
-    DATA --> ML["🧠 ML, Data Science &amp; Deep Learning<br/>MeridianRisk Credit Risk &amp; Benchmarking"]:::ml
+    DATA --> ML["🧠 ML, Data Science &amp; Deep Learning<br/>MeridianRisk &amp; PowerCast AI"]:::ml
     ML --> GENAI["✨ GenAI, LLMs, RAG &amp; Agentic AI<br/>FIT4U AI Coach &amp; Ongoing Exploration"]:::ai
 ```
 
@@ -170,29 +170,41 @@ flowchart LR
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-#### Machine Learning
+#### Machine Learning &amp; Forecasting
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-153052?style=for-the-badge)
 ![CatBoost](https://img.shields.io/badge/CatBoost-0D9488?style=for-the-badge)
+![Optuna](https://img.shields.io/badge/Optuna-1E406B?style=for-the-badge)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
+![Time-Series Forecasting](https://img.shields.io/badge/Time--Series_Forecasting-0C203A?style=for-the-badge)
 ![Deep Learning](assets/badge-deep-learning.svg)
 ![SHAP](https://img.shields.io/badge/SHAP-334155?style=for-the-badge)
 
 #### AI &amp; Generative AI
 ![Generative AI & LLMs](assets/badge-genai-llms.svg)
 ![RAG & Agentic AI](assets/badge-rag-agentic.svg)
+![Groq](https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge)
 ![Google Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 
-#### Frameworks, Tools &amp; Deployment
+#### Frameworks, Testing &amp; Deployment
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git_%26_Git_LFS-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+#### Hardware &amp; IoT
+![ESP32](https://img.shields.io/badge/ESP32-0C203A?style=for-the-badge&logo=espressif&logoColor=white)
+![Embedded Systems](https://img.shields.io/badge/Embedded_Systems-334155?style=for-the-badge)
 
 ---
 
