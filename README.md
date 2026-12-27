@@ -84,16 +84,16 @@ flowchart LR
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4>⚡ <a href="https://github.com/itzzkishore/PowerCast-AI">PowerCast AI — Electricity Load Forecasting &amp; Grid Analytics</a> <em>(Published Final-Year EEE Capstone)</em></h4>
+      <h4>⚡ <a href="https://github.com/itzzkishore/PowerCast-AI">PowerCast AI — Short-Term Grid-Level Load Forecasting System Using a Multi-Horizon Ensemble with XGBoost</a> <em>(Published Final-Year EEE Capstone)</em></h4>
       <p>
-        End-to-end 15-minute regional electricity demand forecasting platform combining direct multi-horizon XGBoost modeling, conformal uncertainty intervals, live weather/LLM integrations, and a full-stack web command center.
+        End-to-end 15-minute regional electricity demand forecasting platform combining direct multi-horizon XGBoost modeling, conformal uncertainty intervals, live weather/LLM integrations, and a full-stack web command center (originally paired with an <strong>ESP32 + ACS712 + ZMPT101B</strong> IoT sensing prototype in the capstone report).
       </p>
       <ul>
         <li>Forecasts <strong>24 hours ahead (96 × 15-min steps)</strong> from 7-day load windows (<code>672</code> observations) using <strong>96 XGBoost regressors</strong> across 21 engineered lag, rolling, and calendar features (<code>SOUTH_TN_TNEB</code> &amp; <code>SWISS_GRID</code>).</li>
         <li>Implemented strict purged time-series evaluation, diagnostic residual-learning V2 experiments (<strong>−19.2% MAE</strong> vs. original artifact, <strong>90.9% Q90 coverage</strong>), and zero-fallback CSV validation.</li>
         <li>Built with <strong>Next.js 15</strong>, <strong>FastAPI</strong>, live <strong>OpenWeather</strong> telemetry, and a <strong>Groq LLM</strong> (<code>openai/gpt-oss-120b</code>) grid assistant, with optional <strong>Supabase Auth/RLS</strong> and <strong>Docker</strong> recipes.</li>
       </ul>
-      <p><strong>Tech Stack:</strong> <code>Python</code> • <code>XGBoost</code> • <code>FastAPI</code> • <code>Next.js 15</code> • <code>TypeScript</code> • <code>Groq LLM</code> • <code>Supabase</code> • <code>Docker</code></p>
+      <p><strong>Tech Stack:</strong> <code>Python</code> • <code>XGBoost</code> • <code>FastAPI</code> • <code>Next.js 15</code> • <code>TypeScript</code> • <code>Groq LLM</code> • <code>Supabase</code> • <code>Docker</code> • <code>ESP32 (Capstone)</code></p>
       <p><a href="https://github.com/itzzkishore/PowerCast-AI">View Repository &rarr;</a></p>
     </td>
   </tr>
