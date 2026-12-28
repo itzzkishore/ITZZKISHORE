@@ -53,7 +53,7 @@ flowchart LR
     classDef ai fill:#1b0b2e,stroke:#ff007f,stroke-width:2px,color:#ffffff
 
     EEE["⚡ EEE Foundation<br/>Embedded Systems &amp;<br/>2 Patented Innovations"]:::eee --> DATA["🐍 Python, SQL &amp; Data Automation<br/>MAP Compliance &amp; Matching Engine"]:::data
-    DATA --> ML["🧠 ML, Data Science &amp; Deep Learning<br/>MeridianRisk &amp; PowerCast AI"]:::ml
+    DATA --> ML["🧠 ML, Data Science &amp; Deep Learning<br/>MeridianRisk, GridSense AI &amp; PowerCast AI"]:::ml
     ML --> GENAI["✨ GenAI, LLMs, RAG &amp; Agentic AI<br/>FIT4U AI Coach &amp; Ongoing Exploration"]:::ai
 ```
 
@@ -80,6 +80,21 @@ flowchart LR
         <a href="https://github.com/itzzkishore/bad-debt-prediction-meridianrisk">View Repository &rarr;</a> &nbsp;|&nbsp;
         <a href="https://meridianrisk-app-production.up.railway.app/">Live Application &rarr;</a>
       </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>🌐 <a href="https://github.com/itzzkishore/GridSense-AI">GridSense AI — Tamil Nadu Short-Term Electricity Load Forecasting</a> <em>(Portfolio Edition)</em></h4>
+      <p>
+        Focused, production-minded load forecasting platform for <strong>Tamil Nadu (<code>SOUTH_TN_TNEB</code>)</strong> distilled from my final-year capstone — zero mock tabs, zero simulated telemetry, single regional XGBoost artifact (<code>78.93 MiB</code> via Git LFS), and an Aurora Grid dark glassmorphism UI.
+      </p>
+      <ul>
+        <li>Forecasts <strong>24 hours ahead (96 × 15-min steps)</strong> from validated 7-day CSV windows (<code>672</code> rows) using <strong>96 direct XGBoost regressors</strong> across 21 engineered lag, rolling, and calendar features with conformal <strong>Q10–Q90</strong> uncertainty bands.</li>
+        <li>Strict zero-fallback validation (ISO-8601 UTC millisecond &amp; gap/duplicate checks), optional weather feature suggestions, and honest purged Stage 3.1 benchmarking (<strong>−19.2% MAE</strong>, <strong>90.9% Q90 coverage</strong> in diagnostic V2 residual XGBoost).</li>
+        <li>Built with <strong>Next.js 15</strong>, <strong>FastAPI</strong>, live <strong>OpenWeather</strong> (Chennai / Madurai / Coimbatore), and a <strong>Groq LLM</strong> (<code>openai/gpt-oss-120b</code>) assistant; ready for <strong>Vercel + Railway</strong> deployment with opt-in stateless public demo mode.</li>
+      </ul>
+      <p><strong>Tech Stack:</strong> <code>Python</code> • <code>XGBoost</code> • <code>FastAPI</code> • <code>Next.js 15</code> • <code>TypeScript</code> • <code>Recharts</code> • <code>Groq LLM</code> • <code>OpenWeather</code> • <code>Docker</code> • <code>Git LFS</code></p>
+      <p><a href="https://github.com/itzzkishore/GridSense-AI">View Repository &rarr;</a></p>
     </td>
   </tr>
   <tr>
@@ -197,6 +212,7 @@ flowchart LR
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Git](https://img.shields.io/badge/Git_%26_Git_LFS-F05032?style=for-the-badge&logo=git&logoColor=white)
