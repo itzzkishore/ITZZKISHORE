@@ -86,7 +86,7 @@ flowchart LR
     <td colspan="2" valign="top">
       <h4>🌐 <a href="https://github.com/itzzkishore/GridSense-AI">GridSense AI — Tamil Nadu Short-Term Electricity Load Forecasting</a> <em>(Portfolio Edition)</em></h4>
       <p>
-        Focused, production-minded load forecasting platform for <strong>Tamil Nadu (<code>SOUTH_TN_TNEB</code>)</strong> distilled from my final-year capstone — zero mock tabs, zero simulated telemetry, single regional XGBoost artifact (<code>78.93 MiB</code> via Git LFS), and an Aurora Grid dark glassmorphism UI.
+        Focused, production-minded load forecasting platform for <strong>Tamil Nadu (<code>SOUTH_TN_TNEB</code>)</strong> distilled from my final-year capstone — zero mock tabs, zero simulated telemetry, and a single regional XGBoost artifact (<code>78.93 MiB</code> via Git LFS).
       </p>
       <ul>
         <li>Forecasts <strong>24 hours ahead (96 × 15-min steps)</strong> from validated 7-day CSV windows (<code>672</code> rows) using <strong>96 direct XGBoost regressors</strong> across 21 engineered lag, rolling, and calendar features with conformal <strong>Q10–Q90</strong> uncertainty bands.</li>
