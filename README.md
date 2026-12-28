@@ -84,17 +84,20 @@ flowchart LR
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4>🌐 <a href="https://github.com/itzzkishore/GridSense-AI">GridSense AI — Tamil Nadu Short-Term Electricity Load Forecasting</a> <em>(Portfolio Edition)</em></h4>
+      <h4>🌐 <a href="https://github.com/itzzkishore/GridSense-AI">GridSense AI — Tamil Nadu Short-Term Electricity Load Forecasting</a> &nbsp;|&nbsp; <a href="https://gridsenseai-three.vercel.app">Live Application &rarr;</a></h4>
       <p>
         Focused, production-minded load forecasting platform for <strong>Tamil Nadu (<code>SOUTH_TN_TNEB</code>)</strong> distilled from my final-year capstone — zero mock tabs, zero simulated telemetry, and a single regional XGBoost artifact (<code>78.93 MiB</code> via Git LFS).
       </p>
       <ul>
         <li>Forecasts <strong>24 hours ahead (96 × 15-min steps)</strong> from validated 7-day CSV windows (<code>672</code> rows) using <strong>96 direct XGBoost regressors</strong> across 21 engineered lag, rolling, and calendar features with conformal <strong>Q10–Q90</strong> uncertainty bands.</li>
         <li>Strict zero-fallback validation (ISO-8601 UTC millisecond &amp; gap/duplicate checks), optional weather feature suggestions, and honest purged Stage 3.1 benchmarking (<strong>−19.2% MAE</strong>, <strong>90.9% Q90 coverage</strong> in diagnostic V2 residual XGBoost).</li>
-        <li>Built with <strong>Next.js 15</strong>, <strong>FastAPI</strong>, live <strong>OpenWeather</strong> (Chennai / Madurai / Coimbatore), and a <strong>Groq LLM</strong> (<code>openai/gpt-oss-120b</code>) assistant; ready for <strong>Vercel + Railway</strong> deployment with opt-in stateless public demo mode.</li>
+        <li>Built with <strong>Next.js 15</strong>, <strong>FastAPI</strong>, live <strong>OpenWeather</strong> (Chennai / Madurai / Coimbatore), and a <strong>Groq LLM</strong> (<code>openai/gpt-oss-120b</code>) assistant; deployed on <strong>Vercel + Railway</strong> with stateless public demo mode.</li>
       </ul>
-      <p><strong>Tech Stack:</strong> <code>Python</code> • <code>XGBoost</code> • <code>FastAPI</code> • <code>Next.js 15</code> • <code>TypeScript</code> • <code>Recharts</code> • <code>Groq LLM</code> • <code>OpenWeather</code> • <code>Docker</code> • <code>Git LFS</code></p>
-      <p><a href="https://github.com/itzzkishore/GridSense-AI">View Repository &rarr;</a></p>
+      <p><strong>Tech Stack:</strong> <code>Python</code> • <code>XGBoost</code> • <code>FastAPI</code> • <code>Next.js 15</code> • <code>TypeScript</code> • <code>Recharts</code> • <code>Groq LLM</code> • <code>OpenWeather</code> • <code>Docker</code> • <code>Vercel</code> • <code>Railway</code></p>
+      <p>
+        <a href="https://github.com/itzzkishore/GridSense-AI">View Repository &rarr;</a> &nbsp;|&nbsp;
+        <a href="https://gridsenseai-three.vercel.app">Live Application &rarr;</a>
+      </p>
     </td>
   </tr>
   <tr>
