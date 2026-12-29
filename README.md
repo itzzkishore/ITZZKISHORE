@@ -132,13 +132,14 @@ flowchart LR
     <td width="50%" valign="top">
       <h4>🏋️ <a href="https://github.com/itzzkishore/FIT4U---AI-Personal-Fitness-Coach">FIT4U — AI Personal Fitness Coach</a></h4>
       <p>
-        Conversational AI personal fitness chatbot providing tailored workout and nutrition guidance based on user onboarding profiles and injury-aware prompts.
+        Full-stack streaming AI fitness coaching platform built with an <strong>Editorial Athletic UI</strong> (Signal Lime accent), profile-aware coaching, structured workout plans, and progress analytics.
       </p>
       <ul>
-        <li>Built interactive onboarding and chat UI with <strong>Next.js</strong> and <strong>TypeScript</strong>.</li>
-        <li>Integrated server-side API route with the <strong>Gemini API</strong> (<code>gemini-2.5-flash</code>) for context-aware coaching responses.</li>
+        <li>Real-time streaming chat via <strong>Groq</strong> (<code>openai/gpt-oss-120b</code>, low-latency mode) with automatic chat titles (<code>openai/gpt-oss-20b</code>) and persistent conversation history.</li>
+        <li>Schema-enforced weekly workout generation &amp; one-click plan extraction using <strong>Gemini 2.5 Flash</strong> + <strong>Zod</strong>, paired with day checklists, streaks, and a 7-day <strong>Recharts</strong> dashboard.</li>
+        <li>Secured with <strong>Google OAuth (NextAuth v5)</strong> and parameterized SQL on <strong>Neon PostgreSQL</strong> (<code>@auth/pg-adapter</code>).</li>
       </ul>
-      <p><strong>Tech Stack:</strong> <code>Next.js</code> • <code>TypeScript</code> • <code>Gemini API</code></p>
+      <p><strong>Tech Stack:</strong> <code>Next.js 16</code> • <code>React 19</code> • <code>TypeScript</code> • <code>Tailwind CSS v4</code> • <code>Neon PostgreSQL</code> • <code>NextAuth v5</code> • <code>Groq LLM</code> • <code>Gemini 2.5 Flash</code> • <code>Recharts</code></p>
       <p><a href="https://github.com/itzzkishore/FIT4U---AI-Personal-Fitness-Coach">View Repository &rarr;</a></p>
     </td>
   </tr>
@@ -217,6 +218,7 @@ flowchart LR
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/Neon_PostgreSQL-00E599?style=for-the-badge&logo=postgresql&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Git](https://img.shields.io/badge/Git_%26_Git_LFS-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
