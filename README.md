@@ -130,17 +130,20 @@ flowchart LR
       <p><a href="https://github.com/itzzkishore/MAP-Compliance-Monitoring-Project">View Repository &rarr;</a></p>
     </td>
     <td width="50%" valign="top">
-      <h4>🏋️ <a href="https://github.com/itzzkishore/FIT4U---AI-Personal-Fitness-Coach">FIT4U — AI Personal Fitness Coach</a></h4>
+      <h4>🏋️ <a href="https://github.com/itzzkishore/FIT4U---AI-Personal-Fitness-Coach">FIT4U — AI Personal Fitness Coach</a> &nbsp;|&nbsp; <a href="https://fit4u-ai.vercel.app/">Live Demo &rarr;</a></h4>
       <p>
         Full-stack streaming AI fitness coaching platform built with an <strong>Editorial Athletic UI</strong> (Signal Lime accent), profile-aware coaching, structured workout plans, and progress analytics.
       </p>
       <ul>
         <li>Real-time streaming chat via <strong>Groq</strong> (<code>openai/gpt-oss-120b</code>, low-latency mode) with automatic chat titles (<code>openai/gpt-oss-20b</code>) and persistent conversation history.</li>
         <li>Schema-enforced weekly workout generation &amp; one-click plan extraction using <strong>Gemini 2.5 Flash</strong> + <strong>Zod</strong>, paired with day checklists, streaks, and a 7-day <strong>Recharts</strong> dashboard.</li>
-        <li>Secured with <strong>Google OAuth (NextAuth v5)</strong> and parameterized SQL on <strong>Neon PostgreSQL</strong> (<code>@auth/pg-adapter</code>).</li>
+        <li>Secured with <strong>Google OAuth (NextAuth v5)</strong> and parameterized SQL on <strong>Neon PostgreSQL</strong> (<code>@auth/pg-adapter</code>); deployed on <strong>Vercel</strong>.</li>
       </ul>
-      <p><strong>Tech Stack:</strong> <code>Next.js 16</code> • <code>React 19</code> • <code>TypeScript</code> • <code>Tailwind CSS v4</code> • <code>Neon PostgreSQL</code> • <code>NextAuth v5</code> • <code>Groq LLM</code> • <code>Gemini 2.5 Flash</code> • <code>Recharts</code></p>
-      <p><a href="https://github.com/itzzkishore/FIT4U---AI-Personal-Fitness-Coach">View Repository &rarr;</a></p>
+      <p><strong>Tech Stack:</strong> <code>Next.js 16</code> • <code>React 19</code> • <code>TypeScript</code> • <code>Tailwind CSS v4</code> • <code>Neon PostgreSQL</code> • <code>NextAuth v5</code> • <code>Groq LLM</code> • <code>Gemini 2.5 Flash</code> • <code>Recharts</code> • <code>Vercel</code></p>
+      <p>
+        <a href="https://github.com/itzzkishore/FIT4U---AI-Personal-Fitness-Coach">View Repository &rarr;</a> &nbsp;|&nbsp;
+        <a href="https://fit4u-ai.vercel.app/">Live Demo &rarr;</a>
+      </p>
     </td>
   </tr>
   <tr>
