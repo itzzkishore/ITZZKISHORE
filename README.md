@@ -2,7 +2,7 @@
 
 <h1>Hi there 👋, I'm Kishorekumar S</h1>
 
-<h3>Aspiring AI/ML Engineer | 2026 EEE Graduate | Machine Learning, Data Science &amp; Generative AI</h3>
+<h3>AI/ML Engineer (Fresher) | 2026 B.E. EEE | Python, Machine Learning &amp; Generative AI</h3>
 
 <p>
   <a href="mailto:kishorekumar.eee08@gmail.com">
@@ -14,7 +14,7 @@
 </p>
 
 <p>
-  <sub>2026 Electrical &amp; Electronics Engineering graduate transitioning into AI/ML through hands-on machine learning, data automation, and deployed web applications.</sub>
+  <sub>2026 Electrical &amp; Electronics Engineering graduate building end-to-end ML, GenAI, and data-driven applications.</sub>
 </p>
 
 <p>
@@ -31,11 +31,9 @@
 
 ## 👨‍💻 About Me
 
-I'm a **2026 Electrical and Electronics Engineering graduate** from Chennai, India, transitioning into **AI/ML Engineering** and **Data Science**.
+I'm a **2026 Electrical and Electronics Engineering graduate** from Chennai, India, focused on **AI/ML Engineering**, **Generative AI**, and **Data Science**.
 
-My core technical focus is on **Python**, **SQL**, **Machine Learning**, and **Data Science**, built through practical, industry-derived project implementations covering data preparation, imbalanced classification benchmarking, MySQL pipelines, and deployed FastAPI applications.
-
-Alongside supervised machine learning, I am actively learning and building with **Deep Learning**, **Generative AI**, **Large Language Models (LLMs)**, **Retrieval-Augmented Generation (RAG)**, and **Agentic AI**.
+I build end-to-end ML and GenAI applications: uncertainty-aware electricity-load forecasting with XGBoost and FastAPI, a streaming fitness coach with structured LLM output and PostgreSQL, and data-driven credit-risk and SQL automation systems.
 
 I learn best by building end-to-end systems—turning raw datasets and problem statements into structured, reproducible, and testable software.
 
@@ -54,7 +52,7 @@ flowchart LR
 
     EEE["⚡ EEE Foundation<br/>Embedded Systems &amp;<br/>2 Patented Innovations"]:::eee --> DATA["🐍 Python, SQL &amp; Data Automation<br/>MAP Compliance &amp; Matching Engine"]:::data
     DATA --> ML["🧠 ML, Data Science &amp; Deep Learning<br/>MeridianRisk, GridSense AI &amp; PowerCast AI"]:::ml
-    ML --> GENAI["✨ GenAI, LLMs, RAG &amp; Agentic AI<br/>FIT4U AI Coach &amp; Ongoing Exploration"]:::ai
+    ML --> GENAI["✨ GenAI, LLMs, RAG &amp; Agentic AI<br/>FIT4U AI Coach &amp; Structured LLM Output"]:::ai
 ```
 
 ---
@@ -66,7 +64,7 @@ flowchart LR
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <h4>🏦 <a href="https://github.com/itzzkishore/bad-debt-prediction-meridianrisk">MeridianRisk — Bad Debt Prediction &amp; Credit Risk Assessment</a> &nbsp;|&nbsp; <a href="https://meridianrisk-app-production.up.railway.app/">Live Application &rarr;</a></h4>
+      <h4>🏦 <a href="https://github.com/itzzkishore/MeridianRisk">MeridianRisk — Bad Debt Prediction &amp; Credit Risk Assessment</a> &nbsp;|&nbsp; <a href="https://meridianrisk-app-production.up.railway.app/">Live Application &rarr;</a></h4>
       <p>
         An industry-derived credit-risk implementation developed through ProITbridge training using modified project datasets <em>(individual learner adaptation, not an original client deliverable or ProITbridge-endorsed product)</em>.
       </p>
@@ -77,7 +75,7 @@ flowchart LR
       </ul>
       <p><strong>Tech Stack:</strong> <code>Python</code> • <code>pandas</code> • <code>scikit-learn</code> • <code>XGBoost</code> • <code>CatBoost</code> • <code>MLflow</code> • <code>SHAP</code> • <code>FastAPI</code> • <code>Jinja2</code> • <code>Docker</code> • <code>Railway</code></p>
       <p>
-        <a href="https://github.com/itzzkishore/bad-debt-prediction-meridianrisk">View Repository &rarr;</a> &nbsp;|&nbsp;
+        <a href="https://github.com/itzzkishore/MeridianRisk">View Repository &rarr;</a> &nbsp;|&nbsp;
         <a href="https://meridianrisk-app-production.up.railway.app/">Live Application &rarr;</a>
       </p>
     </td>
@@ -90,7 +88,7 @@ flowchart LR
       </p>
       <ul>
         <li>Forecasts <strong>24 hours ahead (96 × 15-min steps)</strong> from validated 7-day CSV windows (<code>672</code> rows) using <strong>96 direct XGBoost regressors</strong> across 21 engineered lag, rolling, and calendar features with conformal <strong>Q10–Q90</strong> uncertainty bands.</li>
-        <li>Strict zero-fallback validation (ISO-8601 UTC millisecond &amp; gap/duplicate checks), optional weather feature suggestions, and honest purged Stage 3.1 benchmarking (<strong>−19.2% MAE</strong>, <strong>90.9% Q90 coverage</strong> in diagnostic V2 residual XGBoost).</li>
+        <li>Strict zero-fallback validation (ISO-8601 UTC millisecond &amp; gap/duplicate checks), optional weather feature suggestions, and purged Stage 3.1 diagnostic benchmarking on an unverified dataset: MAE improved from <strong>329.8 to 266.3 MW</strong> versus the original artifact (−19.2%), with 90.9% Q90 coverage; the 24-hour seasonal-naive baseline achieved 265.6 MW MAE.</li>
         <li>Built with <strong>Next.js 15</strong>, <strong>FastAPI</strong>, live <strong>OpenWeather</strong> (Chennai / Madurai / Coimbatore), and a <strong>Groq LLM</strong> (<code>openai/gpt-oss-120b</code>) assistant; deployed on <strong>Vercel + Railway</strong> with stateless public demo mode.</li>
       </ul>
       <p><strong>Tech Stack:</strong> <code>Python</code> • <code>XGBoost</code> • <code>FastAPI</code> • <code>Next.js 15</code> • <code>TypeScript</code> • <code>Recharts</code> • <code>Groq LLM</code> • <code>OpenWeather</code> • <code>Docker</code> • <code>Vercel</code> • <code>Railway</code></p>
@@ -130,7 +128,7 @@ flowchart LR
       <p><a href="https://github.com/itzzkishore/MAP-Compliance-Monitoring-Project">View Repository &rarr;</a></p>
     </td>
     <td width="50%" valign="top">
-      <h4>🏋️ <a href="https://github.com/itzzkishore/FIT4U---AI-Personal-Fitness-Coach">FIT4U — AI Personal Fitness Coach</a> &nbsp;|&nbsp; <a href="https://fit4u-ai.vercel.app/">Live Demo &rarr;</a></h4>
+      <h4>🏋️ <a href="https://github.com/itzzkishore/FIT4U">FIT4U — AI Personal Fitness Coach</a> &nbsp;|&nbsp; <a href="https://fit4u-ai.vercel.app/">Live Demo &rarr;</a></h4>
       <p>
         Full-stack streaming AI fitness coaching platform built with an <strong>Editorial Athletic UI</strong> (Signal Lime accent), profile-aware coaching, structured workout plans, and progress analytics.
       </p>
@@ -141,7 +139,7 @@ flowchart LR
       </ul>
       <p><strong>Tech Stack:</strong> <code>Next.js 16</code> • <code>React 19</code> • <code>TypeScript</code> • <code>Tailwind CSS v4</code> • <code>Neon PostgreSQL</code> • <code>NextAuth v5</code> • <code>Groq LLM</code> • <code>Gemini 2.5 Flash</code> • <code>Recharts</code> • <code>Vercel</code></p>
       <p>
-        <a href="https://github.com/itzzkishore/FIT4U---AI-Personal-Fitness-Coach">View Repository &rarr;</a> &nbsp;|&nbsp;
+        <a href="https://github.com/itzzkishore/FIT4U">View Repository &rarr;</a> &nbsp;|&nbsp;
         <a href="https://fit4u-ai.vercel.app/">Live Demo &rarr;</a>
       </p>
     </td>
